@@ -6,6 +6,6 @@
 
 One image summing up the world's news of Sunday, 29 November 2026: Spain votes in a snap general election, a magnitude 5.0 earthquake shakes Los Angeles, Netanyahu offers rival Gadi Eisenkot the first turn as prime minister, Alcaraz fires Spain into the Davis Cup final, Gukesh holds Sindarov to a draw in the World Chess Championship, and OPEC+ meets as the Strait of Hormuz stays shut.
 
-Every story was verified against reporting dated 29 November 2026 (Reuters, USGS, The Hindu, OPEC) before it was drawn. The image is drawn as HTML+CSS (`render.html`, rendered with headless Chromium by `render.mjs`) and stored as `entry.png`; `main.ts` copies it to the output directory.
+Every story was verified against reporting dated 29 November 2026 (Reuters, USGS, The Hindu, OPEC) before it was drawn. The image is stored as `entry.png`; `main.ts` copies it to the output directory.
 
 Entry for the [make.fun news-image bounty for 29 November 2026](https://make.fun/bounty/news-image-20261129).
